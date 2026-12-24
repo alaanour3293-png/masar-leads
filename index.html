@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مسار — متابعة العملاء</title>
+<meta name="description" content="مسار: أداة عربية صغيرة لمراكز التدريب ومعارض السيارات والعقارات — كل عميل له خطوة جاية وميعاد متابعة، ورسالة واتساب جاهزة في ضغطة.">
+<meta name="theme-color" content="#14243d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314243d'/%3E%3Ctext x='32' y='45' font-family='Tahoma,Arial' font-size='34' font-weight='bold' fill='%23c9a227' text-anchor='middle'%3E%D9%85%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">م</span>
+      <span class="brand-text">
+        <strong>مسار</strong>
+        <span>متابعة العملاء</span>
+      </span>
+    </div>
+    <button class="biz-chip" id="btn-biz" type="button" aria-label="تبديل النشاط">
+      <span class="biz-dot" aria-hidden="true"></span>
+      <span id="biz-name">مركز تدريب</span>
+      <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 10l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </header>
+
+  <main id="view" class="view" aria-live="polite"></main>
+
+  <nav class="tabbar" id="tabbar" aria-label="التنقل">
+    <a class="tab" href="#/leads" data-tab="leads">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>العملاء</span>
+    </a>
+    <a class="tab" href="#/today" data-tab="today">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 10h17M8 3.5v3M16 3.5v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>النهاردة</span>
+      <b class="tab-badge" id="badge-today" hidden>0</b>
+    </a>
+    <a class="tab" href="#/reports" data-tab="reports">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V11M12 19V5M19 19v-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <span>التقارير</span>
+    </a>
+  </nav>
+
+</div>
+
+<div id="sheet-root"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="seed.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
