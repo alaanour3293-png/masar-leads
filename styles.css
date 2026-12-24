@@ -63,7 +63,7 @@ input,select,textarea{font-family:inherit;font-size:1rem;color:inherit}
   display:grid;place-items:center;
   font-weight:800;font-size:19px;line-height:1;flex:0 0 auto;
 }
-.brand-text{display:flex;flex-direction:column;min-width:0}
+.brand-text{display:flex;flex-direction:column;min-width:0;flex:0 1 auto}
 .brand-text strong{font-size:17px;font-weight:800;letter-spacing:.2px}
 .brand-text span{font-size:11px;color:#b9c6d8;margin-top:-3px}
 
@@ -75,7 +75,6 @@ input,select,textarea{font-family:inherit;font-size:1rem;color:inherit}
   padding:6px 10px;
   font-size:11.5px;font-weight:600;
   flex:0 0 auto;
-  max-width:64%;
   white-space:nowrap;
 }
 .biz-chip #biz-name{overflow:visible}
