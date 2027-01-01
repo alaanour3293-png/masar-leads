@@ -1,11 +1,24 @@
-# مسار — متابعة العملاء
+# Masar Leads
 
-أداة عربية (RTL) صغيرة لمراكز التدريب ومعارض السيارات والعقارات: كل عميل له خطوة جاية وميعاد متابعة، وشاشة «النهاردة» بتقولك مين مستني رد، ورسالة واتساب جاهزة في ضغطة.
+مسار — أداة عربية لمتابعة العملاء (نسخة تجريبية). Live: https://masar-leads.pages.dev
 
-- واجهة ثابتة (HTML/CSS/JS) بدون سيرفر، والبيانات تتحفظ في `localStorage` وبتفضل بعد إعادة التحميل.
-- بيانات تجريبية: ٣ نشاطات × ٢٥ عميل، أسماء وأرقام وهمية بالكامل.
-- الميعاد محسوب كإزاحة أيام من تاريخ أول فتح، فالبيانات تفضل حيّة.
-- النسخة المنشورة: https://masar-leads.pages.dev
+**Live:** https://masar-leads.pages.dev
 
-## الملفات
-`index.html` · `styles.css` · `app.js` · `seed.js` (مولّد بـ `gen_seed.py`)
+
+## Run it
+
+```bash
+# static project
+git clone https://github.com/alaanour3293-png/masar-leads
+cd masar-leads
+python3 -m http.server 8000
+# open http://localhost:8000
+```
+
+## What it does not do
+
+This is a demo with sample data. There is no database, no login and no payments; the data resets when you reload.
+
+## Part of Madar
+
+Madar builds Arabic-first business systems and sites. Start at https://dr-alaa-portfolio.pages.dev
